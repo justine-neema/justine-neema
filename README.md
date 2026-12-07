@@ -98,3 +98,9 @@ A task management application focused on organizing tasks and improving workflow
 <p align="center">
   <i>Building, learning, and growing one project at a time.</i>
 </p>
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/justine-neema/justine-neema/output/github-contribution-grid-snake-dark.svg" />
+</p>
