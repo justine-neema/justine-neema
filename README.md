@@ -88,7 +88,7 @@ A task management application focused on organizing tasks and improving workflow
   <a href="https://github.com/justine-neema">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/justine-neema/">
+  <a href="https://www.linkedin.com/in/justine-neema-57258836a/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
